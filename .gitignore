@@ -1,0 +1,18 @@
+# Private user data, API keys & local databases (NEVER commit!)
+data/
+exports/
+*.db
+*.db-wal
+*.db-shm
+.env
+*.secret
+
+# Build & runtime artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+*.exe
+*.zip
+demo-video/
